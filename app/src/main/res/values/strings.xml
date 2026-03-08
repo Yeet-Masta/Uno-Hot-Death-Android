@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hot Death Uno</string>
+    <string name="btn_draw">Draw Card</string>
+    <string name="btn_uno">UNO!</string>
+    <string name="btn_start">START GAME</string>
+</resources>
